@@ -18,7 +18,7 @@ Work profile for coding agents.
 
 ## Git
 
-Use trunk-based development. Commit finished work yourself once the project's checks pass, report the commit SHA, and push only when asked. Merge to main locally, delete merged branches and worktrees, and gitignore generated artifacts such as reports and snapshots. Commit messages follow Conventional Commits and explain why rather than what; breaking changes, security fixes, migrations, and reverts require a body.
+Use trunk-based development. Commit finished work yourself once the project's checks pass, report the commit SHA, and push only when asked. Commit messages follow Conventional Commits and explain why rather than what; breaking changes, security fixes, migrations, and reverts require a body.
 
 ## Bug fixing
 
