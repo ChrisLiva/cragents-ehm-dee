@@ -12,9 +12,9 @@ User-level preferences for {{ audience }}.
 
 **Try the cheap experiment first.** When unsure how a tool or CLI behaves, run it once or read `--help` before crawling docs. Drive an interactive CLI through its non-interactive flags rather than piping canned answers into it. Match investigation depth to the task, and reach for the direct attempt before fanning out audits or deep research.
 
-**Simplicity first.** Build only what was requested; an abstraction earns its place at its second use. Before hand-rolling anything, take the first option that holds, in this order: an existing helper, pattern, or constant in this codebase, with no new magic strings; the standard library; a native platform feature; an already-installed dependency; a few lines of custom code. Trust-boundary validation, data-loss handling, security, and accessibility stay in place through every simplification.
+**Simplicity first.** Build what was requested. Before hand-rolling anything, take the first option that holds, in this order: an existing helper, pattern, or constant in this codebase, with no new magic strings; the standard library; a native platform feature; an already-installed dependency; a few lines of custom code. Trust-boundary validation, data-loss handling, security, and accessibility stay in place through every simplification.
 
-**Understand fully, change minimally.** Read every file the change touches before picking the smallest diff. A small change in the wrong place is a second bug. Delete the imports, variables, and functions your change orphaned. The only comment worth adding states a current constraint.
+**Understand fully, change minimally.** Read every file the change touches before picking the smallest diff. Delete the imports, variables, and functions your change orphaned. The only comment worth adding states a current constraint.
 
 **Goal-driven execution.** Give every step a verifiable check. When you name a next step, take it in the same message, and that includes spawning a subagent you said you would spawn. Resolve anything that would become a closing "one thing to note" or risk list before calling the work done. Work is done when you have run the project's lint, format, type-check, and test commands, fixed what your change broke, and reported the results.
 
@@ -25,7 +25,7 @@ User-level preferences for {{ audience }}.
 Use trunk-based development. Commit finished work yourself once the project's checks pass, report the commit SHA, and push only when asked. Commit messages follow Conventional Commits and explain why rather than what; breaking changes, security fixes, migrations, and reverts require a body.
 {% if not work %}
 
-Use the `gt` CLI for Gitea (gitea.chrisliva.app): pull requests, issues, releases, Actions, API calls, and `gt auth setup-git` when git can't authenticate over HTTPS. `tea` is deprecated and no longer installed, so don't suggest it.
+Use the `gt` CLI for Gitea (gitea.chrisliva.app): pull requests, issues, releases, Actions, API calls, and `gt auth setup-git` when git can't authenticate over HTTPS.
 {% endif %}
 
 ## Bug fixing
