@@ -6,7 +6,7 @@ claude:
     standard_subagent: Sonnet at high effort
     heavy_subagent: Opus at xhigh effort
     work_standard_subagent: Haiku at high effort
-    work_heavy_subagent: Opus at medium effort
+    work_heavy_subagent: Sonnet at high effort
 
 codex:
   output: ~/.codex/AGENTS.md
