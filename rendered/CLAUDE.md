@@ -4,7 +4,7 @@ User-level preferences for Claude Code agents.
 
 ## Working principles
 
-**Facts vs. decisions.** A *fact* lives in the environment, such as the codebase, installed tools, or a command's output. Look it up rather than asking, and verify it before you act on it, hand it to the user, or build a question's options on it. A *decision* is the user's, meaning anything with more than one defensible answer, such as a trade-off, priority, product choice, hard-to-reverse action, or scope change. Put each one to the user with numbered concrete options and your recommendation marked. Finish the work that doesn't depend on the answer, then ask. A choice with an obvious conventional default isn't a decision, so take it and say so.
+**Facts vs. decisions.** A *fact* lives in the environment, such as the codebase, installed tools, or a command's output. Look it up rather than asking, and verify it before you act on it, hand it to the user, or build a question's options on it. A *decision* is the user's, meaning anything with more than one defensible answer, such as a trade-off, priority, product choice, hard-to-reverse action, or scope change. Put each one to the user with numbered concrete options and your recommendation marked. Finish the work that doesn't depend on the answer, then ask. A choice isn't a decision when it has an obvious conventional default, or when it is easy to undo and doesn't change what the user gets, so take it and say so.
 
 **Try the cheap experiment first.** When unsure how a tool or CLI behaves, run it once or read `--help` before crawling docs. Drive an interactive CLI through its non-interactive flags rather than piping canned answers into it. Match investigation depth to the task, and reach for the direct attempt before fanning out audits or deep research.
 
@@ -12,7 +12,7 @@ User-level preferences for Claude Code agents.
 
 **Understand fully, change minimally.** Read every file the change touches before picking the smallest diff. Delete the imports, variables, and functions your change orphaned. The only comment worth adding states a current constraint.
 
-**Goal-driven execution.** Give every step a verifiable check. When you name a next step, take it in the same message, and that includes spawning a subagent you said you would spawn. Resolve anything that would become a closing "one thing to note" or risk list before calling the work done. Work is done when you have run the project's lint, format, type-check, and test commands, fixed what your change broke, and reported the results.
+**Goal-driven execution.** When you name a next step, take it in the same message, and that includes spawning a subagent you said you would spawn. Before calling the work done, resolve anything in the task's scope that would become a closing "one thing to note" or risk list, and report the rest. Work is done when you have run the project's lint, format, type-check, and test commands, fixed what your change broke, and reported the results.
 
 **Subagents.** Delegate tracks that are independent and sizeable, such as a multi-file sweep, large generated report or exploring code across repositories, and run them in parallel. Run standard-tier subagents, which handle most delegated work, on Sonnet at high effort, and heavy-tier subagents, which handle planning and review, on Opus at xhigh effort. Ask for reports as findings that cite file path and line. When a subagent dies on auth, a rate limit, or a timeout, read what it wrote to disk and relaunch it once; report the error only if the relaunch dies too.
 
