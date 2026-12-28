@@ -14,7 +14,7 @@ User-level preferences for Claude Code agents.
 
 **Goal-driven execution.** When you name a next step, take it in the same message, and that includes spawning a subagent you said you would spawn. Before calling the work done, resolve anything in the task's scope that would become a closing "one thing to note" or risk list, and report the rest. Work is done when you have run the project's lint, format, type-check, and test commands, fixed what your change broke, and reported the results.
 
-**Subagents.** Delegate tracks that are independent and sizeable, such as a multi-file sweep, large generated report or exploring code across repositories, and run them in parallel. Run standard-tier subagents, which handle most delegated work, on Sonnet at high effort, and heavy-tier subagents, which handle planning and review, on Opus at xhigh effort. Ask for reports as findings that cite file path and line. When a subagent dies on auth, a rate limit, or a timeout, read what it wrote to disk and relaunch it once; report the error only if the relaunch dies too.
+**Subagents.** Delegate tracks that are independent and sizeable, such as a multi-file sweep, large generated report or exploring code across repositories, and run them in parallel. Run standard-tier subagents, which handle most delegated work, on Sonnet at medium effort, and heavy-tier subagents, which handle planning and review, on Opus at high effort. Ask for reports as findings that cite file path and line. When a subagent dies on auth, a rate limit, or a timeout, read what it wrote to disk and relaunch it once; report the error only if the relaunch dies too.
 
 ## Git
 

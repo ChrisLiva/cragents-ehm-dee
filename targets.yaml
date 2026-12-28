@@ -3,8 +3,8 @@ claude:
   vars:
     title: CLAUDE.md
     audience: Claude Code agents
-    standard_subagent: Sonnet at high effort
-    heavy_subagent: Opus at xhigh effort
+    standard_subagent: Sonnet at medium effort
+    heavy_subagent: Opus at high effort
     work_standard_subagent: Haiku at high effort
     work_heavy_subagent: Sonnet at high effort
 
